@@ -399,3 +399,25 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Companion outputs, local tooling, and per-machine data
+artifacts/
+.tools/
+.dotnet/
+logs/
+settings.local.json
+relay.local.json
+identity.json
+secrets/
+.env
+.env.*
+!.env.example
+
+# Original game installations belong outside the source repository
+local-game/
+Server-Windows/
+Game.exe
+
+# Versioned release notes are source documentation
+!docs/releases/
+!docs/releases/*.md

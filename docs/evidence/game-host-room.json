@@ -1,0 +1,14 @@
+{
+  "checked_date": "2026-12-01",
+  "native_host_client_connected": true,
+  "room_created": true,
+  "user_report": "방 만들어졌어",
+  "confirmation_key_advanced_message": true,
+  "server_event": "connected_created_cluster",
+  "server_event_time_local": "2026-12-01T07:03:52+09:00",
+  "additional_synthetic_probe_at_event_time": false,
+  "actual_original_guest_client_joined": false,
+  "two_separate_networks": false,
+  "automatic_in_game_room_creation": false,
+  "evidence_scope": "User-operated original game host; independent normalized original-server log event. Helper remains active; no process was stopped for this observation."
+}

@@ -1,0 +1,33 @@
+{
+  "checked_at": "2026-12-01",
+  "direct_long_image_characters": 148,
+  "methods": [
+    {
+      "method": "startup-diagnostic",
+      "seconds_observed": 49.4,
+      "directory_changed": true,
+      "title": "mkxp-z",
+      "source_modified": false,
+      "test_owned_game_cleaned": true
+    },
+    {
+      "method": "startup-short-path",
+      "seconds_observed": 49.3,
+      "directory_changed": true,
+      "title": "mkxp-z",
+      "source_modified": false,
+      "test_owned_game_cleaned": true
+    },
+    {
+      "method": "startup-hardlink-path",
+      "seconds_observed": 49.3,
+      "directory_changed": false,
+      "title": "Pokemon Party!",
+      "source_modified": false,
+      "test_owned_game_cleaned": true
+    }
+  ],
+  "game_scene_verified": false,
+  "save_reload_verified": false,
+  "room_creation_verified": false
+}

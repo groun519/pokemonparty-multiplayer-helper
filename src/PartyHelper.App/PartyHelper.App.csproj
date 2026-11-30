@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>PokemonPartyHelper</AssemblyName>
+    <Product>파티 헬퍼</Product>
+    <Copyright>Copyright (c) 2026 groun519</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RuntimeFrameworkVersion>10.0.15</RuntimeFrameworkVersion>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../PartyHelper.Core/PartyHelper.Core.csproj" /></ItemGroup>
+</Project>

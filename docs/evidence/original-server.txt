@@ -1,0 +1,5 @@
+[02:06:56] [서버] 원본 서버 실행
+[02:06:56] [서버] 원본 서버의 UDP 수신 확인
+ACTUAL_SERVER_UDP_READY
+[02:06:56] [서버] 앱에서 시작한 서버 종료
+SERVER_STOPPED_SHIPPED_FILES_UNCHANGED

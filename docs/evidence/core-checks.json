@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Portal never accepts HTTP readiness and cancellation stops its child",
+    "passed": true
+  },
+  {
+    "name": "Portal UDP endpoint and isolated stream target survive until owned shutdown",
+    "passed": true
+  },
+  {
+    "name": "Portal retries rejected relays and observes UDP backhaul loss",
+    "passed": true
+  },
+  {
+    "name": "single start and manual stop retain game",
+    "passed": true
+  },
+  {
+    "name": "cancel during connection rolls back server",
+    "passed": true
+  },
+  {
+    "name": "failed startup does not run game or publish code",
+    "passed": true
+  },
+  {
+    "name": "game exit cleans transport and server",
+    "passed": true
+  },
+  {
+    "name": "transport recovery retains existing server and game",
+    "passed": true
+  },
+  {
+    "name": "server exit invalidates the public endpoint",
+    "passed": true
+  },
+  {
+    "name": "UPnP finite mapping and owned cleanup",
+    "passed": true
+  },
+  {
+    "name": "UPnP CGNAT/private addresses never published",
+    "passed": true
+  },
+  {
+    "name": "UPnP refuses permanent mappings and rolls back",
+    "passed": true
+  },
+  {
+    "name": "UPnP never overwrites an existing mapping",
+    "passed": true
+  },
+  {
+    "name": "UPnP lost reply still rolls back committed mapping",
+    "passed": true
+  },
+  {
+    "name": "UPnP cleanup does not remove a replaced mapping",
+    "passed": true
+  },
+  {
+    "name": "UPnP disabled owned mapping is still removed",
+    "passed": true
+  },
+  {
+    "name": "UPnP selects the active WAN service",
+    "passed": true
+  },
+  {
+    "name": "UPnP renewal failure is observable",
+    "passed": true
+  },
+  {
+    "name": "actual process tree readiness and owned termination",
+    "passed": true
+  },
+  {
+    "name": "launcher exit does not equal final game exit",
+    "passed": true
+  },
+  {
+    "name": "long-path launch preserves original files and follows configured window title",
+    "passed": true
+  },
+  {
+    "name": "launch cache refuses a redirected cache root",
+    "passed": true
+  },
+  {
+    "name": "cancellation after launch-view preparation does not start a game",
+    "passed": true
+  },
+  {
+    "name": "settings persist outside game folder",
+    "passed": true
+  },
+  {
+    "name": "incomplete original installation fails before server start",
+    "passed": true
+  },
+  {
+    "name": "new runtime reuses an already running game without owning its termination",
+    "passed": true
+  }
+]

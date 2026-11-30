@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "clients": 2,
+  "server_registration_snapshots": true,
+  "same_room_snapshot": true,
+  "original_game_window": true,
+  "original_files_unchanged": true,
+  "manual_stop_retained_game": true,
+  "actual_game_client_joined": false,
+  "two_separate_networks": false
+}

@@ -1,0 +1,178 @@
+{
+  "checked_date": "2026-12-01",
+  "same_computer_public_relay_probe": true,
+  "game_used": false,
+  "account_created": false,
+  "results": [
+    {
+      "relay": "https://s-h.day",
+      "ready": true,
+      "udpAllocated": true,
+      "packets": [
+        {
+          "client": 0,
+          "bytes": 64,
+          "exact": true
+        },
+        {
+          "client": 0,
+          "bytes": 1024,
+          "exact": true
+        },
+        {
+          "client": 0,
+          "bytes": 1200,
+          "exact": true
+        },
+        {
+          "client": 1,
+          "bytes": 64,
+          "exact": true
+        },
+        {
+          "client": 1,
+          "bytes": 1024,
+          "exact": true
+        },
+        {
+          "client": 1,
+          "bytes": 1200,
+          "exact": true
+        }
+      ],
+      "peers": 2,
+      "observations": [
+        {
+          "keys": [
+            "level",
+            "added_relays",
+            "removed_relays",
+            "listener_relays",
+            "time",
+            "message"
+          ],
+          "message": "reconciled relay listeners",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "release_version",
+            "tcp_target",
+            "service_name",
+            "relays",
+            "time",
+            "message"
+          ],
+          "message": "starting portal tunnel; public URLs will be logged as relays become ready",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "udp_target",
+            "service_name",
+            "time",
+            "message"
+          ],
+          "message": "udp relay enabled",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "address",
+            "udp_addr",
+            "time",
+            "message"
+          ],
+          "message": "raw transport endpoints allocated",
+          "error": ""
+        },
+        {
+          "event": "relay_status",
+          "state": "ready",
+          "keys": [
+            "level",
+            "event",
+            "relay_url",
+            "state",
+            "public_url",
+            "deselected",
+            "alias_url",
+            "address",
+            "time",
+            "message"
+          ],
+          "message": "service ready at <url> (short URL: <url>",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "component",
+            "address",
+            "remote_addr",
+            "time",
+            "message"
+          ],
+          "message": "quic backhaul connected",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "udp_addr",
+            "relay_url",
+            "time",
+            "message"
+          ],
+          "message": "UDP tunnel ready",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "target",
+            "time",
+            "message"
+          ],
+          "message": "udp proxy loop started, waiting for datagrams",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "time",
+            "message"
+          ],
+          "message": "tunnel shutting down",
+          "error": ""
+        },
+        {
+          "keys": [
+            "level",
+            "time",
+            "message"
+          ],
+          "message": "tunnel shutdown complete",
+          "error": ""
+        }
+      ],
+      "endpointStored": false,
+      "forwardingPassed": true,
+      "boundary1238": true,
+      "oversizedIngressDropped": true,
+      "oversizedReplyDropped": true,
+      "normalPacketAfterOversize": true,
+      "renewalObservationMilliseconds": 100464,
+      "expiryExtendedSeconds": 90,
+      "udpAddressUnchangedAfterRenewal": true,
+      "packetAfterRenewal": true,
+      "exitCode": 0,
+      "processStopped": true,
+      "forwardingStopped": true,
+      "ownLeaseRemoved": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "Arithmetic consequences of observed AST constants only; not game execution or measured game packets",
+  "relay_limit": 1238,
+  "unchanged_limit": 1200,
+  "fragment_body": 1000,
+  "fragment_header": 9,
+  "fragment_wire_max": 1009,
+  "max_parts": 512,
+  "oversize_fallback_threshold": 512001,
+  "samples": [
+    {
+      "compressed_message_bytes": 1200,
+      "mode": "unchanged",
+      "modeled_max_datagram": 1200
+    },
+    {
+      "compressed_message_bytes": 1201,
+      "mode": "fragmented",
+      "modeled_max_datagram": 1009
+    },
+    {
+      "compressed_message_bytes": 1238,
+      "mode": "fragmented",
+      "modeled_max_datagram": 1009
+    },
+    {
+      "compressed_message_bytes": 65507,
+      "mode": "fragmented",
+      "modeled_max_datagram": 1009
+    },
+    {
+      "compressed_message_bytes": 512000,
+      "mode": "fragmented",
+      "modeled_max_datagram": 1009
+    },
+    {
+      "compressed_message_bytes": 512001,
+      "mode": "original-oversize-fallback",
+      "modeled_max_datagram": 512001
+    }
+  ]
+}

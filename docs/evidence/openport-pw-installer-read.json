@@ -1,0 +1,24 @@
+{
+  "checked_date": "2026-12-01",
+  "scope": "Final targeted read-only lookup of exact installer URLs published on the provider homepage",
+  "homepage_public_claims": [
+    "anonymous persistent TCP and UDP port forwarding",
+    "Rathole-based native Rust core"
+  ],
+  "web_tool_results": [
+    { "url": "https://openport.pw/install.ps1", "result": "URL is not accessible via this tool" },
+    { "url": "https://openport.pw/install.sh", "result": "URL is not accessible via this tool" },
+    { "url": "https://openport.pw/install.cmd", "result": "URL is not accessible via this tool" }
+  ],
+  "earlier_local_https_result": "Node ECONNRESET and Windows default HttpClient request failure",
+  "official_gui_link": "https://openport.pw/OpenPort.exe",
+  "official_gui_web_tool_result": "Unsupported content-type: application/octet-stream; no executable acquired or run",
+  "official_source_or_redistribution_license_link_found": false,
+  "service_registration_contract_recovered": false,
+  "private_api_or_control_port_guessed": false,
+  "installer_executed": false,
+  "account_or_key_created": false,
+  "tunnel_session_started": false,
+  "security_or_tls_bypass_attempted": false,
+  "conclusion": "Provider homepage remains a documented candidate, but supported anonymous bootstrap, client provenance/redistribution rights and service connection contract are not established. This lookup does not prove the service is globally unavailable."
+}

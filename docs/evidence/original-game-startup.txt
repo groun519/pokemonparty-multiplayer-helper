@@ -1,0 +1,7 @@
+[06:08:24] [서버] 원본 서버 실행
+[06:08:25] [서버] 원본 서버의 UDP 수신 확인
+[06:08:25] [게임] 긴 경로 호환 실행 준비 · 원본 파일 유지
+[06:08:25] [게임] 원본 게임 실행 요청
+ACTUAL_GAME_EXPECTED_WINDOW_TITLE_CONFIRMED
+[06:08:28] [서버] 앱에서 시작한 서버 종료
+ACTUAL_SERVER_STOP_RETAINED_GAME_AND_ORIGINAL_FILES

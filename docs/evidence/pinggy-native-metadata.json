@@ -1,0 +1,10 @@
+{
+  "checked_utc": "2026-11-30T20:55:03.6761225+00:00",
+  "scope": "C# Cdecl/uint32 ABI metadata and required exports only; no configuration/tunnel/account/network calls",
+  "native_version": "0.3.2",
+  "native_commit": "6b8804bc2162929c223eb266b18e400c8687f5f8",
+  "dll_sha256": "62910e8b2b94d969cbe19eb1cc29f32742834b4f72e6c5fa5eee7506de5e8bd2",
+  "required_exports_present": true,
+  "public_session_started": false,
+  "passed": true
+}

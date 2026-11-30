@@ -1,0 +1,66 @@
+{
+  "checked_utc": "2026-11-30T20:44:07.578Z",
+  "sdk": "@pinggy/pinggy@0.5.4",
+  "node": "v24.13.0",
+  "anonymous": true,
+  "token_used": false,
+  "browser_used": false,
+  "device_signup": false,
+  "auto_reconnect": false,
+  "account_created": false,
+  "session_attempts": 1,
+  "public_endpoint_allocated": true,
+  "passed": false,
+  "scope": "Two ordinary UDP sockets on this machine through the public relay to a loopback echo server; no original game or independent internet circuits.",
+  "public_address_count": 1,
+  "endpoint_format": "udp://hostname:port (redacted)",
+  "state_after_start": "live",
+  "roundtrips": [
+    {
+      "guest": 1,
+      "packets": [
+        {
+          "bytes": 64,
+          "equal": true
+        },
+        {
+          "bytes": 1024,
+          "equal": true
+        },
+        {
+          "bytes": 1200,
+          "equal": true
+        }
+      ]
+    },
+    {
+      "guest": 2,
+      "packets": [
+        {
+          "bytes": 64,
+          "equal": true
+        },
+        {
+          "bytes": 1024,
+          "equal": true
+        },
+        {
+          "bytes": 1200,
+          "equal": true
+        }
+      ]
+    }
+  ],
+  "server_peer_identity_counts": [
+    1,
+    1
+  ],
+  "two_distinct_server_peers": true,
+  "server_messages_before_stop": 6,
+  "state_after_stop": "closed",
+  "error_type": "Error",
+  "error_category": "sdk-error",
+  "cleanup_error": true,
+  "local_udp_port_released": true,
+  "finished_utc": "2026-11-30T20:44:11.662Z"
+}

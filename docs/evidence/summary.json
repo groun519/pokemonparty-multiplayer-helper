@@ -1,0 +1,153 @@
+{
+  "checked_at": "2026-12-01",
+  "core_passed": 26,
+  "core_total": 26,
+  "ui_light": {
+    "passed": true,
+    "states": [
+      {
+        "phase": "Idle",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Starting",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Hosting",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": true
+      },
+      {
+        "phase": "Failed",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Stopping",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Stopped",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      }
+    ],
+    "logToggle": true,
+    "helpToggle": true
+  },
+  "ui_dark": {
+    "passed": true,
+    "states": [
+      {
+        "phase": "Idle",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Starting",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Hosting",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": true
+      },
+      {
+        "phase": "Failed",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Stopping",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      },
+      {
+        "phase": "Stopped",
+        "width": 460,
+        "height": 254,
+        "buttonX": 317,
+        "buttonY": 60.5,
+        "canCopy": false
+      }
+    ],
+    "logToggle": true,
+    "helpToggle": true
+  },
+  "original_server": "Actual original Ruby process UDP ownership, cleanup and critical shipped-file hashes passed.",
+  "external_multiplayer": "Native original host connected and created its room. Two synthetic protocol clients through public Portal also passed shared-room snapshots. Actual original guest-client joining and separate physical networks remain unverified.",
+  "game_startup": "Long-path INI-read error resolved using unchanged original bytes at a short image path. Actual GameRuntime expected title, server stop retaining game, and critical original hashes confirmed. Game scenes/save/reload not verified.",
+  "room_creation": "Native original host room creation confirmed by user after advancing its confirmation message, corroborated by the original server connected_created_cluster event. Automatic in-game room creation is not implemented.",
+  "managed_relay": "Portal is integrated as the default app provider. Actual C# auto-download/hash verification, two plain UDP clients/six echoes, original-server registration, cancellation, fallback and owned shutdown passed. Source establishes long-session capability; long-duration measurement is not an implementation gate.",
+  "portal_original_server": {
+    "passed": true,
+    "clients": 2,
+    "server_registration_snapshots": true,
+    "same_room_snapshot": true,
+    "original_game_window": true,
+    "original_files_unchanged": true,
+    "manual_stop_retained_game": true,
+    "actual_game_client_joined": false,
+    "two_separate_networks": false
+  },
+  "native_host_room": {
+    "checked_date": "2026-12-01",
+    "native_host_client_connected": true,
+    "room_created": true,
+    "user_report": "방 만들어졌어",
+    "confirmation_key_advanced_message": true,
+    "server_event": "connected_created_cluster",
+    "server_event_time_local": "2026-12-01T07:03:52+09:00",
+    "additional_synthetic_probe_at_event_time": false,
+    "actual_original_guest_client_joined": false,
+    "two_separate_networks": false,
+    "automatic_in_game_room_creation": false,
+    "evidence_scope": "User-operated original game host; independent normalized original-server log event. Helper remains active; no process was stopped for this observation."
+  },
+  "public_native_room_listing": {
+    "passed": true,
+    "original_room_list_via_public_portal": true,
+    "rooms": 1,
+    "players": 1,
+    "registered_probe_players": false,
+    "native_guest_client_used": false
+  }
+}

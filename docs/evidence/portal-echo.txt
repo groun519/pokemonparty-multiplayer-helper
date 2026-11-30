@@ -1,0 +1,4 @@
+[06:49:21] [연결] Portal 연결 도구를 내려받는 중입니다.
+[06:49:22] [연결] Portal 연결 도구를 내려받고 확인했습니다.
+[06:49:23] [연결] Portal 외부 UDP 연결 준비 완료
+ACTUAL_CSHARP_PORTAL_TWO_CLIENTS_SIX_ECHOES_AND_SHUTDOWN_PASSED

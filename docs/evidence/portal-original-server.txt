@@ -1,0 +1,11 @@
+[06:52:41] [호스팅] 실행 준비 시작
+[06:52:41] [서버] 원본 서버 실행
+[06:52:42] [서버] 원본 서버의 UDP 수신 확인
+[06:52:43] [연결] Portal 외부 UDP 연결 준비 완료
+[06:52:43] [게임] 긴 경로 호환 실행 준비 · 원본 파일 유지
+[06:52:43] [게임] 원본 게임 실행 요청
+[06:52:43] [호스팅] 외부 연결 준비 완료
+ACTUAL_ORIGINAL_SERVER_REGISTERED_TWO_PROTOCOL_CLIENTS_VIA_PORTAL
+[06:52:44] [호스팅] 호스팅 종료 요청
+[06:52:44] [서버] 앱에서 시작한 서버 종료
+ACTUAL_PORTAL_SESSION_STOP_RETAINED_GAME_AND_ORIGINAL_FILES
