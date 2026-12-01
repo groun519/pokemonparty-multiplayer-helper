@@ -8,13 +8,15 @@
 
 **[Windows x64용 v0.1.0 다운로드](https://github.com/groun519/pokemonparty-multiplayer-helper/releases/download/v0.1.0/party-helper-0.1.0-windows-x64.zip)** · [모든 릴리스](https://github.com/groun519/pokemonparty-multiplayer-helper/releases)
 
-현재는 첫 시험 배포입니다. ZIP을 모두 압축 해제한 뒤 `PokemonPartyHelper.exe`를 실행하세요. .NET을 별도로 설치할 필요는 없습니다. GitHub의 `Source code` 파일은 개발용 소스입니다.
+ZIP을 모두 압축 해제한 뒤 `PokemonPartyHelper.exe`를 실행하세요.
 
 ## 사용 방법
 
-Windows 64비트와 압축을 모두 푼 포켓몬 파티 원본이 필요합니다. 현재 확인한 게임은 `Pokemon Party!_20261125`입니다. 실행 파일을 직접 만들려면 아래의 [빌드](#빌드)를 참고하세요.
+Windows 64비트와 압축을 모두 푼 포켓몬 파티 원본이 필요합니다.
 
 ### 방장
+
+서버 파일은 포켓몬 파티 본편의 `Server-Windows` 폴더에 포함되어 있어 별도로 받을 필요가 없습니다.
 
 1. 배포 폴더의 `PokemonPartyHelper.exe`를 실행합니다.
 2. 하단의 **선택**을 눌러 `Game.exe`와 `Server-Windows`가 있는 게임 폴더를 등록합니다. 다음 실행부터는 기억합니다.
@@ -39,24 +41,6 @@ Windows 64비트와 압축을 모두 푼 포켓몬 파티 원본이 필요합니
 - 제목줄의 **?** 또는 **F1**에서 도움말을 볼 수 있습니다.
 - 게임의 방 생성 안내에서 멈춰 보이면 확인키를 눌러 주세요.
 - 접속 코드를 전달하기 전에 게임 안에서 온라인 방을 만들었는지 확인해 주세요.
-
-## 빌드
-
-Windows에서 .NET SDK 10.0.404 또는 같은 feature band의 후속 패치를 사용합니다.
-
-```powershell
-.\build.ps1 -Task Publish
-```
-
-실행 파일은 `artifacts/windows-x64/PokemonPartyHelper.exe`, 배포 ZIP은 `artifacts/party-helper-0.1.0-windows-x64.zip`에 생성됩니다. 배포본에는 .NET 실행 환경이 포함됩니다.
-
-프로젝트 구조, 개별 검사와 SDK 경로 지정은 [개발 안내](docs/development.md)를 참고하세요.
-
-## 확인 범위
-
-방장의 원본 게임 방 생성·서버 접속과 공개 주소를 통한 방 목록 조회를 확인했습니다. 다른 PC의 실제 원본 게임 참가와 서로 다른 인터넷 회선에서의 플레이는 추가 확인이 필요합니다. 자세한 결과는 [검증 기록](docs/verification.md)에 정리했습니다.
-
-게임 안의 방 생성은 직접 하는 방식입니다. 도우미는 원본 게임과 서버 파일을 수정하지 않습니다.
 
 ## 라이선스
 
